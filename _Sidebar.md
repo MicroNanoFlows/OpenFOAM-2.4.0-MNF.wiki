@@ -10,6 +10,8 @@
  * [Solver: Installation][md-7]
 * [DSMC][dsmc]
  * [Algorithm][dsmc-1]
+* [Repository][rep]
+ * [Installation][rep-1]
 
 [home]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki
 [md]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Molecular-Dynamics
@@ -18,7 +20,7 @@
 [md-3]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/MD-Limitations
 [md-4]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/MD-Algorithmic-Stability
 [md-5]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/MD-Reduced-Units
-[md-6]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/MD-Solver:-Description
-[md-7]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/MD-Solver:-Installation
 [dsmc]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Direct-Simulation-Monte-Carlo
 [dsmc-1]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/DSMC-Algorithm
+[rep]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Repository-Description
+[rep-1]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Repository-Installation
