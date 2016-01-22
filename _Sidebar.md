@@ -6,8 +6,6 @@
  * [Limitations][md-3]
  * [Algorithmic Stability][md-4]
  * [Reduced Units][md-5]
- * [Solver: Description][md-6]
- * [Solver: Installation][md-7]
 * [DSMC][dsmc]
  * [Algorithm][dsmc-1]
 * [Repository][rep]
