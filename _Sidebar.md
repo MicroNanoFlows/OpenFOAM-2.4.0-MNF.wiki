@@ -1,8 +1,8 @@
 # Contents
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Molecular Dynamics][md]
+* [Direct Simulation Monte Carlo][dsmc]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki
+[md]: https://github.com/myproject/wiki/Technical-documentation
+[dsmc]: https://github.com/myproject/wiki/User-manual
