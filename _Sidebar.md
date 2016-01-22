@@ -6,7 +6,7 @@
  * [MD Limitations][md-3]
  * [MD Algorithmic Stability][md-4]
  * [MD Reduced Units][md-5]
-* [Direct Simulation Monte Carlo][dsmc]
+* [Direct Simulation Monte Carlo (DSMC)][dsmc]
 
 [home]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki
 [md]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Molecular-Dynamics
