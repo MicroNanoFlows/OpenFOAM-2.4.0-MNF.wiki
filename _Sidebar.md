@@ -7,7 +7,7 @@
  * [Algorithmic Stability][md-4]
  * [Reduced Units][md-5]
 * [DSMC][dsmc]
- * [Algorithm[dsmc-1]
+ * [Algorithm][dsmc-1]
 
 [home]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki
 [md]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Molecular-Dynamics
