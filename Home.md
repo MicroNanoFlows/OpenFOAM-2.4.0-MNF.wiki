@@ -1,4 +1,4 @@
-## Welcome to MicroNanoFlows GitHub Wiki
+## Welcome to the MicroNanoFlows GitHub Wiki
 
 <p align="center"><a href="http://www.micronanoflows.ac.uk/" target="_blank"><img src="http://www.micronanoflows.ac.uk/userImages/mnfbannerlogo.png" height="200"></a></p>
 
