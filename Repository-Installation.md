@@ -37,7 +37,7 @@ If OpenFOAM has never been installed on the machine in question before then plea
    8. ./getCmake
    8. ./makeCmake
    8. wmSET $FOAM_SETTINGS 
- 9. Once ParaView has built it informs you of 3 system variables that need to be exported, ParaView_Dir, PATH and PV_PLUGIN_PATH. It is recommended you add these as new exports to the end of your alias after the existing "export WM_NCOMPPROCS=".
- 10. Either close your terminal session and re-open or source the new .bashrc file with _source $HOME/.bashrc_
- 11. Load the new alias with the command _of24MNF_ to ensure all paths are set. You will need to load this alias in the future before using any application within the repository.
- 12. Enter the OpenFOAM-2.4.0-MNF folder and type ./Allwmake, once this is complete you will have a working OpenFOAM-2.4.0 installation that also includes the MicroNanoFlows group codes.
+9. Once ParaView has built it informs you of 3 system variables that need to be exported, ParaView_Dir, PATH and PV_PLUGIN_PATH. It is recommended you add these as new exports to the end of your alias after the existing "export WM_NCOMPPROCS=".
+10. Either close your terminal session and re-open or source the new .bashrc file with _source $HOME/.bashrc_
+11. Load the new alias with the command _of24MNF_ to ensure all paths are set. You will need to load this alias in the future before using any application within the repository.
+12. Enter the OpenFOAM-2.4.0-MNF folder and type ./Allwmake, once this is complete you will have a working OpenFOAM-2.4.0 installation that also includes the MicroNanoFlows group codes.
