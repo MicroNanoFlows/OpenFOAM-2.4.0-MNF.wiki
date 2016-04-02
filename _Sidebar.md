@@ -1,11 +1,6 @@
 # Contents
 * [Home][home]
 * [MD][md]
- * [Algorithm][md-1]
- * [Potentials][md-2]
- * [Limitations][md-3]
- * [Algorithmic Stability][md-4]
- * [Reduced Units][md-5]
 * [DSMC][dsmc]
  * [Algorithm][dsmc-1]
 * [Repository][rep]
