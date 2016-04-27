@@ -1,5 +1,5 @@
 # Introduction
-There are many fluid dynamics problems where computational fluid dynamics, such as the Navier-Stokes solutions are invalid. Examples include interfacial flows, non-continuum flows in nanopores and unknown constitutive relations in rheological fluids.  
+There are many micro and nano flow problems where standard continuum fluid equations, such as the Navier-Stokes solutions,  are invalid. Examples include interfacial flows, non-continuum flows in nanopores and unknown constitutive relations in rheological fluids.  
 
 Molecular dynamics (MD) is one method for simulating these problems. MD is a discrete, deterministic method that simulates the temporal and spatial dynamics of matter (solid, liquid and gas). Matter is explicitly modelled by atoms or molecules which move according to Newton's second law of motion and which interact together through _potentials_ or _force-fields_. 
 
