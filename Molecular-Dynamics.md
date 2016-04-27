@@ -19,6 +19,9 @@ For a single MD time-step the simulation proceeds as follows:
 5. Compute the acceleration (_**a_i**_) of all molecules.
 6. Update the second half of the velocity for all _**N**_ molecules based on the value of _**a_i**_.
 
+# Tutorial & Documentation
+If you would like to test our MD solver, please download the software and run the equilibrium cube simulation. Please 
+
 
 # Track Record
 
@@ -29,6 +32,8 @@ mdFOAM has been used in the past to deal with various micro/nano flow problems:
 - measurements of contact angles of droplets on surfaces with different wetting characteristics
 - gas flows in nano/micro confined channels for direct measurement of mean free paths and Knudsen effects
 - flows in complex networks, nano/micro channels
+- measurements of slip,
+- precise insertion and deletion of molecules using the FADE algorithm 
 - moving propulsion elements of nano swimmers 
 - evaporation and electrowetting of salt water droplets on heated surfaces  
 - concurrent hybrid MD-continuum simulations: multi-MD subdomains coupled with a 1D CFD formulation
