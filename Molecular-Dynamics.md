@@ -6,11 +6,11 @@ Molecular dynamics (MD) is one method for simulating these problems. MD is a dis
 # Algorithmic Overview
 The MD implementation within mdFOAM is more complex than can be described in a single online page entry, however the basic MD method it employs can be.
 
-If you consider a cubic box of side length _**L**_, filled with  _**N**_ molecules. In MD you start with an initial condition (at time _**t=0**_) that consists of specifying all positions (_**r_i**_), masses (_**m_i**_) and velocities (_**v_i**_), where _**i**_ is an index running over all molecules in the system, _**i = 1,2,...,N**_. Applying periodic boundary conditions is perhaps the simplest and widely-use boundary conditions (although mdFOAM can deal with non-periodic boundary conditions very easily). Periodicity is an important feature in several MD ensembles, since it allows modelling of an infinite system using a finite system of molecules, while maintaining conservation of mass, momentum and energy at the boundaries. 
+If you consider a cubic box of side length _**L**_, filled with  _**N**_ molecules. In MD you start with an initial condition (at time _**t=0**_) that consists of specifying all positions (_**r_i**_), masses (_**m_i**_) and velocities (_**v_i**_), where _**i**_ is an index running over all molecules in the system, _**i = 1,2,...,N**_. Applying periodic boundary conditions is perhaps the simplest and most widely-used boundary condition (although mdFOAM can deal with non-periodic boundary conditions very easily). Periodicity is an important feature in several MD ensembles, since it allows modelling of an infinite system using a finite system of molecules, while maintaining conservation of mass, momentum and energy at the boundaries. 
 
-Molecules move according to Newtonian laws based on forces they accumulate due to interacting with other molecules and any boundary conditions. Numerical integration can be carried out using a typical velocity-Verlet like time stepping scheme.
+Molecules move according to Newtonian laws based on forces they accumulate due to interacting with other molecules and any boundary conditions. Numerical integration can be carried out using a typical velocity-Verlet scheme. 
 
-For a single time-step the simulation sequence computed by mdFOAM is as follows:
+For a single MD time-step the simulation proceeds as follows:
 
 1. Update _half_ of the velocity for all **_N_** molecules in the simulation.
 2. Update the position (_**r_i**_) of all molecules.
@@ -19,4 +19,28 @@ For a single time-step the simulation sequence computed by mdFOAM is as follows:
 5. Compute the acceleration (_**a_i**_) of all molecules.
 6. Update the second half of the velocity for all _**N**_ molecules based on the value of _**a_i**_.
 
-mdFOAM provides a number of potentials as standard but is easily extended to include others due to the modular design ethos of OpenFOAM.
+
+# Track Record
+
+mdFOAM has been used in the past to deal with various micro/nano flow problems:
+
+- flows of water in carbon nanotubes
+- nanodroplets on moving surfaces 
+- measurements of contact angles of droplets on surfaces with different wetting characteristic
+- gas flows in nano/micro confined channels for direct measurement of mean free paths and Knudsen effects
+- flows in complex networks, nano/micro channels
+- moving propulsion elements of nano swimmers
+- slippage measurements on superhydrophobic surfaces 
+- evaporation and electrowetting of salt water droplets on heated surfaces  
+- concurrent hybrid MD-continuum simulations of multi-MD boxes coupled with a 1D continuum formulation
+
+# Features 
+
+mdFOAM provides a number of attractive features:
+- it is implemented in the widely used OpenFOAM software in both academia and industry, and as such uses the same familiar case folder system for running simulations;
+- coupling between mdFOAM and any other CFD solver in hybrid/multiscale algorithms is straightforward;
+- a wide range of MD initialisation tools are available, with a robust framework in place of introducing new initialising models;
+- a wide range of standard pair-potentials are available, with a framework in place of introducing new potential models;
+- a wide range of control-like models (such as density control, thermostating, velocity control etc), with a robust framework in place of introducing new controllers;
+- a wide range of measurement models, with a robust framework in place of introducing new measurements models;
+- the standard set of boundary conditions (e.g. cyclic, reflective, deletion), with a robust framework in place of introducing new boundary models;
