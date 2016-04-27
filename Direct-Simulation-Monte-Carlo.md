@@ -10,8 +10,10 @@ In a DSMC simulation, each simulator particle can represent any number of real a
 
 The basic algorithm that all DSMC solvers follow is:
 
-1. Particles are moved accoring to the time step and their velocity vectors. Any interactions with boundaries are computed during this section of the algorithm
+The mesh is initially filled with particles according to a user-defined macroscopic state of density, velocity and temperature. The main time loop proceeds as:
+
+1. Particles are moved according to the time step and their velocity vectors. Any interactions with boundaries are computed during this section of the algorithm
 2. The particle indexing is updated, i.e. the list of particles in each cell is updated to be used to perform nearest neighbour collisions.
 3. Collisions are performed in a stochastic manner.
-4. Particle properties are sampled to be used to recover macroscopic properties.
 
+Steps 1 to 4 are repeated until a steady state solution is achieved and then macroscopic sampling over a large number of time steps takes place in order to reduce the statistical scatter to an acceptable level.
