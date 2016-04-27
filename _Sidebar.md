@@ -2,7 +2,6 @@
 * [Home][home]
 * [MD][md]
 * [DSMC][dsmc]
- * [Algorithm][dsmc-1]
 * [Repository][rep]
  * [Installation][rep-1]
 
