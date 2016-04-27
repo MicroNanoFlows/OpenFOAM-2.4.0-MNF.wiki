@@ -17,6 +17,6 @@ For a single time-step the simulation sequence computed by mdFOAM is as follows:
 3. Create periodic _images_ of molecules external to the main cell.
 4. Compute the intermolecular forces of all molecules using an appropriate **force field**.
 5. Compute the acceleration (_**a_i**_) of all molecules.
-6. Update the second half of the velocity for all **_N**_ molecules based on the value of _**a_i**_.
+6. Update the second half of the velocity for all _**_N**_ molecules based on the value of _**a_i**_.
 
 mdFOAM provides a number of potentials as standard but is easily extended to include others due to the modular design ethos of OpenFOAM.
