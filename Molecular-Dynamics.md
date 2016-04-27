@@ -37,7 +37,7 @@ mdFOAM has been used in the past to deal with various micro/nano flow problems:
 # Features 
 
 mdFOAM provides a number of attractive features:
-- it is implemented in the widely used OpenFOAM software in both academia and industry, and as such uses the same familiar case folder system for running simulations;
+- it is implemented in the OpenFOAM software, which is widely used in both academia and industry. The same familiar case folder system is maintained for running MD simulations;
 - coupling between mdFOAM and any other CFD solver in hybrid/multiscale algorithms is straightforward;
 - a wide range of MD initialisation tools are available, with a robust framework in place of introducing new initialising models;
 - a wide range of standard pair-potentials are available, with a framework in place of introducing new potential models;
