@@ -20,7 +20,7 @@ For a single MD time-step the simulation proceeds as follows:
 6. Update the second half of the velocity for all _**N**_ molecules based on the value of _**a_i**_.
 
 # Tutorial & Documentation
-Download the MNF OpenFOAM software and run the equilibrium cube simulation. Documentation can on the tutorial can be found here. 
+Download the MNF OpenFOAM software and run the water simulation tutorial case. Documentation and user-guide on this tutorial can be found here (include link). 
 
 <p align="center"><a href="http://www.micronanoflows.ac.uk/" target="_blank"><img src="http://www.micronanoflows.ac.uk/userImages/waterCubeGeometry.png" height="200"></a></p>
 
