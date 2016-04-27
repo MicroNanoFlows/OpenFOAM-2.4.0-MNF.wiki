@@ -24,15 +24,14 @@ For a single MD time-step the simulation proceeds as follows:
 
 mdFOAM has been used in the past to deal with various micro/nano flow problems:
 
-- flows of water in carbon nanotubes
+- flows of water in nanotubes of various materials
 - nanodroplets on moving surfaces 
-- measurements of contact angles of droplets on surfaces with different wetting characteristic
+- measurements of contact angles of droplets on surfaces with different wetting characteristics
 - gas flows in nano/micro confined channels for direct measurement of mean free paths and Knudsen effects
 - flows in complex networks, nano/micro channels
-- moving propulsion elements of nano swimmers
-- slippage measurements on superhydrophobic surfaces 
+- moving propulsion elements of nano swimmers 
 - evaporation and electrowetting of salt water droplets on heated surfaces  
-- concurrent hybrid MD-continuum simulations of multi-MD boxes coupled with a 1D continuum formulation
+- concurrent hybrid MD-continuum simulations: multi-MD subdomains coupled with a 1D CFD formulation
 
 # Features 
 
