@@ -40,8 +40,8 @@ mdFOAM provides a number of attractive features:
 - it is implemented in the OpenFOAM software, which is widely used in both academia and industry. The same familiar case folder system is maintained for running MD simulations;
 - coupling between mdFOAM and any other CFD solver in hybrid/multiscale algorithms is straightforward;
 - a wide range of MD initialisation tools are available, within a robust framework in place of introducing new initialising models;
-- a wide range of standard pair-potentials are available, implemented within a framework in place of introducing new potential models;
-- a wide range of control-like models are available (such as density control, thermostating, velocity control etc), implemented within a robust framework in place of introducing new controllers;
-- a wide range of measurement models are available, implemented within a robust framework in place of introducing new measurements models;
-- the standard set of boundary conditions (e.g. cyclic, reflective, deletion), implemented within a robust framework in place of introducing new boundary models;
+- a wide range of standard pair-potentials are available, implemented within a framework that allows new potential models  to be added very easily;
+- a wide range of control-like models are available (such as density control, thermostating, velocity control etc), implemented within a robust framework that allows new controllers to be added very easily;
+- a wide range of measurement models are available, implemented within a robust framework that allows new measurements models to be added very easily;
+- the standard set of boundary conditions (e.g. cyclic, reflective, deletion), implemented within a robust framework in that allows new boundary models to be added very easily;
 - mdFOAM is running on the Tier 2 ARCHIE-WeSt and Tier 1 ARCHER supercomputers;
