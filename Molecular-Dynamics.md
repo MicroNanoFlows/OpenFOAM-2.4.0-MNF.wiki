@@ -22,7 +22,7 @@ For a single MD time-step the simulation proceeds as follows:
 # Tutorial & Documentation
 If you would like to test our MD solver, please download the software and run the equilibrium cube simulation. Please 
 
-<p align="center"><a href="http://www.micronanoflows.ac.uk/" target="_blank"><img src="http://www.micronanoflows.ac.uk/userImages/WaterSimulations.png" height="200"></a></p>
+<p align="center"><a href="http://www.micronanoflows.ac.uk/" target="_blank"><img src="http://www.micronanoflows.ac.uk/userImages/WaterSimulation.png" height="200"></a></p>
 
 # Track Record
 
