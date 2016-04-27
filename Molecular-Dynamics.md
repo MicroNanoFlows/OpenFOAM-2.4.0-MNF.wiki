@@ -36,7 +36,10 @@ mdFOAM has been used in the past to deal with various micro/nano flow problems:
 - precise insertion and deletion of molecules using the FADE algorithm 
 - moving propulsion elements of nano swimmers 
 - evaporation and electrowetting of salt water droplets on heated surfaces  
-- concurrent hybrid MD-continuum simulations: multi-MD subdomains coupled with a 1D CFD formulation
+- concurrent hybrid MD-continuum simulations (e.g. IMM, HMM-FWC, )
+- multi-MD subdomains coupled with a 1D CFD formulation
+- thermal transpiration in nano channels
+
 
 # Features 
 
