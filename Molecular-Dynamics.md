@@ -22,7 +22,7 @@ For a single MD time-step the simulation proceeds as follows:
 # Tutorial & Documentation
 Download the MNF OpenFOAM software and run the water simulation tutorial case. Documentation and user-guide on this tutorial can be found [here](http://www.micronanoflows.ac.uk/userFiles/mdfoammnfuserguide.pdf). 
 
-<p align="center"><a href="http://www.micronanoflows.ac.uk/" target="_blank"><img src="http://www.micronanoflows.ac.uk/userImages/watercubegeometry.png" height="400"></img></a></p>
+<p align="center"><a href="http://www.micronanoflows.ac.uk/userFiles/mdfoammnfuserguide.pdf" target="_blank"><img src="http://www.micronanoflows.ac.uk/userImages/watercubegeometry.png" height="400"></img></a></p>
 
 # Track Record
 
