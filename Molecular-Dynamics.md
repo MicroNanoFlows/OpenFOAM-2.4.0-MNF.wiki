@@ -51,5 +51,5 @@ mdFOAM provides a number of attractive features:
 - a wide range of standard pair-potentials are available, implemented within a framework that allows new potential models  to be added very easily;
 - a wide range of control-like models are available (such as density control, thermostating, velocity control etc), implemented within a robust framework that allows new controllers to be added very easily;
 - a wide range of measurement models are available, implemented within a robust framework that allows new measurements models to be added very easily;
-- the standard set of boundary conditions (e.g. cyclic, reflective, deletion), implemented within a robust framework in that allows new boundary models to be added very easily;
+- the standard set of boundary conditions (e.g. cyclic, reflective, deletion), implemented within a robust framework that allows new boundary models to be added very easily;
 - mdFOAM is running on the Tier 2 ARCHIE-WeSt and Tier 1 ARCHER supercomputers;
