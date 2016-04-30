@@ -14,7 +14,7 @@ General enquiries: [Stephen Longshaw (STFC)](mailto:stephen.longshaw@stfc.ac.uk?
 
 mdFoam enquiries: [Matthew Borg (University of Edinburgh)](mailto:matthew.borg@ed.ac.uk?Subject=MNF%20GitHub%20Repository)
 
-dsmcFoam enquiries: [Craig White (University of Glasgow](mailto:craig.white.2@glasgow.ac.uk?Subject=MNF%20GitHub%20Repository)
+dsmcFoam enquiries: [Craig White (University of Glasgow)](mailto:craig.white.2@glasgow.ac.uk?Subject=MNF%20GitHub%20Repository)
 
 [md]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Molecular-Dynamics
 [dsmc]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Direct-Simulation-Monte-Carlo
