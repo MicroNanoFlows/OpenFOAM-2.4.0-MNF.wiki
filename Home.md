@@ -11,7 +11,9 @@ The two main MNF group codes described are a [Molecular Dynamics (MD)][md] solve
 For a complete list of the Micro & Nano Flows for Engineering group members please see the main [website](http://www.micronanoflows.ac.uk/people) but for immediate points of contact:
 
 General enquiries: [Stephen Longshaw (STFC)](mailto:stephen.longshaw@stfc.ac.uk?Subject=MNF%20GitHub%20Repository)
+
 mdFoam enquiries: [Matthew Borg (University of Edinburgh)](mailto:matthew.borg@ed.ac.uk?Subject=MNF%20GitHub%20Repository)
+
 dsmcFoam enquiries: [Craig White (University of Glasgow](mailto:craig.white.2@glasgow.ac.uk?Subject=MNF%20GitHub%20Repository)
 
 [md]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Molecular-Dynamics
