@@ -23,8 +23,13 @@ If OpenFOAM has never been installed on the machine in question before then plea
 6. Ensure the MNF OpenFOAM bashrc file is sourced in your environment to set up your system variables. It is recommended this is done by creating an alias in your .bashrc file for future use, this example assumes your OpenFOAM directory is in the default location, however if you have put it somewhere else (i.e. the value you set foamInstall equal to in step 3) then **please use this location instead**:
  6. Edit $HOME/.bashrc.
  6. Add a new alias (updating anything in [] brackets): _"alias of24MNF='source $HOME/OpenFOAM/OpenFOAM-2.4.0-MNF/etc/bashrc; export WM_NCOMPPROCS=[number of threads to compile with]'_
+ 6. Source the newly modified .bashrc file (or open a new terminal).
+ 6. Load the newly created alias, there should be no errors.
 7. To compile the build please then follow these instructions in this order:
- 7. Enter the ThirdParty folder and type ./Allwmake, once this is complete if you do not want to build the paraFoam module then skip to step 7.4, otherwise type ./makeParaView4. If you get an error stating your Qt version is not high enough go to step 7.2, if it informs you that your cmake version is not high enough then go to step 7.3, otherwise go to step 7.4.
+ 7. Enter the ThirdParty folder.
+ 7. If your version of cmake is the same as or less than that provided by the ThirdParty 2.4.0 package (i.e. type cmake --version) then you are OK to proceed to step 7.4, otherwise go to 7.3.
+ 7. You need to use the version of cmake that ships with the ThirdParty 2.4.0 package or earlier for all components to compile (in fact any 2.8.x version should suffice apart from for compiling ParaView, where a version close to the one supplied by the ThirdParty package may be required, this is discussed later on in the guide), therefore type ./makeCmake, once complete type wmSET $FOAM_SETTINGS to add this cmake version to your path (this is only associated with your of24MNF alias so will only be loaded once that is).
+ 7. Type ./Allwmake, once this is complete if you do not want to build the paraFoam module then skip to step 8, otherwise type ./makeParaView4. If you get an error stating your Qt version is not high enough go to step 7.5, if it informs you that your cmake version is not high enough then go to step 7.6, otherwise go to step 7.7.
  7. If the makeParaView4 script informs you your Qt version is not high enough then:
    7. Ensure you have the latest Qt library installed in your machine (use your standard package manager) as well as a Qt4 installation.
     7. Determine the location of the Qt4 libraries on your system, these are installed along with Qt5 for legacy purposes (this is likely to be something like /usr/lib/x86_64-linux-gnu/qt4, use qmake --version to help).
