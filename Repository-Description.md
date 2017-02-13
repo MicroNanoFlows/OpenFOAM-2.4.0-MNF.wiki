@@ -1,4 +1,4 @@
-This repository provides a fully working installation of the OpenFOAM 2.4.0 software suite with the standard **_mdFoam_** and **_dsmcFoam_** applications replaced by newer versions produced by the MicroNanoFlows (MNF) group as a continuation of their original work.
+This repository provides a fully working installation of the OpenFOAM 2.4.0 software suite with the standard **_mdFoam_** and **_dsmcFoam_** applications replaced by newer versions produced by the MicroNanoFlows (MNF) group as a continuation of their original work, named **mdFoam+** and **dsmcFoam+** respectively.
 
 The MNF versions of mdFoam and dsmcFoam are designed to build upon the original functionality of the respective applications, adding a variety of new and more robust versions of existing methodologies as well as more modern software designs with improved serial and parallel performance. 
 
