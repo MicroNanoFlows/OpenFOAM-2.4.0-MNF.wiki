@@ -6,15 +6,15 @@ _The <a href="http://www.micronanoflows.ac.uk/" target="_blank">Micro & Nano Flo
 
 This is intended as a central lookup resource for the MNF group codes that are included as part of this repository. Information provided here will enable you to learn more about the fundamental science behind the codes as well as how to install and use them in a number of computing environments.
 
-The two main MNF group codes described are a [Molecular Dynamics (MD)][md] solver based on the original OpenFOAM mdFoam application but greatly extended and a [Direct Simulation Monte Carlo (DSMC)][dsmc] solver, also based on the original OpenFOAM application but again extended in functionality.
+The two main MNF group codes described are **mdFoam+**, a [Molecular Dynamics (MD)][md] solver based on the original OpenFOAM mdFoam application but greatly extended and **dsmcFoam+**, a [Direct Simulation Monte Carlo (DSMC)][dsmc] solver, also based on the original OpenFOAM application but again extended in functionality.
 
 For a complete list of the Micro & Nano Flows for Engineering group members please see the main [website](http://www.micronanoflows.ac.uk/people) but for immediate points of contact:
 
 General enquiries: [Stephen Longshaw (STFC)](mailto:stephen.longshaw@stfc.ac.uk?Subject=MNF%20GitHub%20Repository)
 
-mdFoam enquiries: [Matthew Borg (University of Edinburgh)](mailto:matthew.borg@ed.ac.uk?Subject=MNF%20GitHub%20Repository)
+mdFoam+ enquiries: [Matthew Borg (University of Edinburgh)](mailto:matthew.borg@ed.ac.uk?Subject=MNF%20GitHub%20Repository)
 
-dsmcFoam enquiries: [Craig White (University of Glasgow)](mailto:craig.white.2@glasgow.ac.uk?Subject=MNF%20GitHub%20Repository)
+dsmcFoam+ enquiries: [Craig White (University of Glasgow)](mailto:craig.white.2@glasgow.ac.uk?Subject=MNF%20GitHub%20Repository)
 
 [md]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Molecular-Dynamics
 [dsmc]: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/wiki/Direct-Simulation-Monte-Carlo
