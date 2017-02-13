@@ -1,6 +1,6 @@
 The following instructions are provided as a basis for compiling the repository on a typical Linux workstation and also under the premise that OpenFOAM has been compiled before. It also aims to ensure a complete installation, including building the paraFoam module. You may skip steps that do not apply to you as you see fit.
 
-The repository includes more detailed documentation on the methods used in the MNF applications with the base Documentation folder, as well as a set of tutorial cases to get you started within the appropriate area of the Tutorials folder.
+The repository includes more detailed documentation on the methods used in the Micro & Nano Flow (MNF) applications with the base Documentation folder, as well as a set of tutorial cases to get you started within the appropriate area of the Tutorials folder.
 
 # 1. Prerequisites
 
